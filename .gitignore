@@ -1,0 +1,16 @@
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+python.local
+.env*
+.streamlit/secrets.toml
+*.log
+*.zip
+data/photos/
+artifacts/
+paddle_models/
+sample/
+upload_csv/

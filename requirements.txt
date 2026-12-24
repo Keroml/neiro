@@ -1,0 +1,13 @@
+# Python 3.10-3.12. Установка:  pip install -r requirements.txt
+# Версии PaddleOCR/PaddlePaddle совпадают с проверенными в учебном проекте-образце.
+paddleocr==3.7.0
+paddlepaddle==3.3.1
+paddlex==3.7.2
+opencv-contrib-python==4.10.0.84
+numpy
+pandas
+streamlit==1.68.0
+scikit-learn
+pytest
+# EasyOCR (необязательно, только для сравнения; тянет за собой torch):
+#   pip install easyocr==1.7.2
